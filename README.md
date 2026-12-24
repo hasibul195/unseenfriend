@@ -1,29 +1,33 @@
 # Unseen Friend
 
-A small side project I made for anonymous one-on-one text chat.
+Unseen Friend is a free anonymous chat site where you talk one-on-one with a real stranger. No account, no profile and no feed.
 
-The idea is simple: open the site, get matched with a stranger, and just talk. No account, no profile, no feed.
-
-If you want to try it: https://unseenfriend.xyz
+**Try it here: https://unseenfriend.com**
 
 ## What it does
 
-- matches you with a real person for a private 1-on-1 chat
-- no sign-up or email needed
-- text only
-- you can leave anytime and get matched again
-- report/block tools are there if a chat goes bad
+- Matches you with a real stranger for a private 1-on-1 chat
+- Text chat and live voice calls
+- Short voice messages in text chat
+- Match by shared interests
+- No sign-up or email needed
+- Skip to a new stranger anytime
+- Report and block tools if a chat goes bad
+- Chats are deleted about 5 minutes after they end
+- Optional friends list with Google sign-in
 
 ## A few notes
 
 - 18+ only
-- chats are temporary (not meant to be permanent)
-- don't share personal info with strangers
+- Chats are temporary
+- Live voice calls are never recorded
+- Never share personal info with strangers
 
 ## Links
 
-- Website: https://unseenfriend.xyz
-- Safety: https://unseenfriend.xyz/safety
-- Privacy: https://unseenfriend.xyz/privacy
+- Website: https://unseenfriend.com
+- FAQ: https://unseenfriend.com/faq
+- Safety: https://unseenfriend.com/safety
+- Privacy: https://unseenfriend.com/privacy
 
-This repo is just the public project page. I'm not sharing the source code here.
+This repo is the public project page. The source code is not shared here.
